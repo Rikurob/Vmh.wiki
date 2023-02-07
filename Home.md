@@ -1,1 +1,1 @@
-Welcome to the Vmh wiki!
+Welcome to the VMH wiki!
